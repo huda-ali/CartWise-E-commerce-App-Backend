@@ -121,9 +121,3 @@ Note: `Policy` is the Shared Kernel `IPolicyService` implementation host (author
 - Authorization asks policy questions via `IPolicyService.Can(user, action, resource)`.
 - Outbox persistence is behind `IOutbox` with `OutboxMessage`.
 
-## 8. Open Questions
-
-- The persistence provider (SQL/NoSQL/ORM) is not yet chosen; Storage module design is pending.
-- The exact set of domain events per module is not yet specified.
-- API style (REST vs. gRPC vs. message-based) is undecided beyond the presence of the async event/outbox contracts.
-- Module project layout in the solution is not yet defined (single solution vs. per-module projects).
