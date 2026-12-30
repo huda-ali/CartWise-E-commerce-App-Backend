@@ -131,33 +131,3 @@ flowchart TB
     SharedKernel -.-> Platform
     Storage -.-> Application
 ```
-
-### Dependency direction (module → Shared Kernel only for shared concerns)
-
-```mermaid
-flowchart LR
-    SK["Shared Kernel (01)"]
-
-    Users["Users (05)"]
-    Auth["Auth (06)"]
-    Catalog["Catalog (07)"]
-    Cart["Cart & Wishlist (11)"]
-    Checkout["Checkout (13)"]
-    Orders["Orders (14)"]
-    Payments["Payments (15)"]
-
-    Users -.-> SK
-    Auth -.-> SK
-    Catalog -.-> SK
-    Cart -.-> SK
-    Checkout -.-> SK
-    Orders -.-> SK
-    Payments -.-> SK
-
-## 10. Open Questions
-
-- Module project layout: one shared project per module, or folders within one project?
-- Communication style between modules: in-process contract calls vs. HTTP vs. message bus (beyond outbox).
-- Persistence provider (relational, document, etc.) and ORM.
-- Authentication scheme (JWT, session, etc.) and token lifecycle.
-- Whether Platform & DevOps contributes runtime libraries or remains infra-only.
