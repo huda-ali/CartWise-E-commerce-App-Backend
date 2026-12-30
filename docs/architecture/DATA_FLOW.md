@@ -183,9 +183,3 @@ flowchart TB
     S --> R
 ```
 
-## 8. Open Questions
-
-- Whether cart contents are revalidated at checkout or snapshotted (affects validation responsibilities).
-- Whether orders store resolved price/coupon snapshots or references only.
-- The exact set of domain event types per workflow.
-- How cross-module read queries are exposed (query APIs in each owning module vs. aggregated read facades).
