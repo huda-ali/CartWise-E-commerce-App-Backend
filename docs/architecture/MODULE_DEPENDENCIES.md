@@ -231,9 +231,3 @@ Reviewing the proposed dependency graph:
 - Therefore **no circular dependencies** exist in the proposed graph.
 
 **Open question**: Whether Checkout should depend on Orders at all, or only emit an event for Orders to create itself — this is documented as an assumption to validate during implementation (see module HLDs).
-
-## 9. Open Questions
-
-- Exact project-per-module layout to enforce dependencies via MSBuild references.
-- Whether module-to-module calls are in-process or cross-service.
-- The precise set of data each module shares (DTOs) vs. keeps private.
