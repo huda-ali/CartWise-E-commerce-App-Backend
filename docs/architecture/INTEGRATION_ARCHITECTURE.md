@@ -113,11 +113,3 @@ flowchart LR
     ST --> BLOB
     BIZ --> AIP
 ```
-
-## 10. Open Questions
-
-- API style (REST, minimal APIs, controllers, versioning strategy).
-- Whether the outbox dispatcher lives in Platform & DevOps (02) or a dedicated process.
-- Exact retry/dead-letter policy for outbox and notification delivery.
-- Whether an external search engine or a database-backed search is used (affects module 09 design).
-- Message broker technology (if any) — currently undetermined.
