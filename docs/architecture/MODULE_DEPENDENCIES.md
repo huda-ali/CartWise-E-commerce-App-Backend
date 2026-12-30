@@ -229,5 +229,3 @@ Reviewing the proposed dependency graph:
   - Pricing & Promotions → Catalog; Catalog does not depend on Pricing. No cycle.
   - Cart → Inventory → Catalog; Catalog does not depend on Cart. No cycle.
 - Therefore **no circular dependencies** exist in the proposed graph.
-
-**Open question**: Whether Checkout should depend on Orders at all, or only emit an event for Orders to create itself — this is documented as an assumption to validate during implementation (see module HLDs).
